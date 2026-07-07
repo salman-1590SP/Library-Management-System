@@ -1,0 +1,15 @@
+agr jab mujhe book add karni hoi tio ka hona chiauye 
+1 user se puche ki book id kha haui
+w/
+
+user se book me kaya upate larna hopga tahia 
+1. title 
+2. autor nae
+3. total copies
+
+
+
+
+book id   101
+tile      abc
+author    abc
