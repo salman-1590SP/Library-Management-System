@@ -57,7 +57,7 @@ I wanted to move beyond small Python exercises and
 start building software that resembles real-world applications.
 This project helped me understand class responsibilities, object interaction, debugging, and project organization.
 
-# This project was built as part of my python learning journey. My focus was on understanding software design, debugging,and
+This project was built as part of my python learning journey. My focus was on understanding software design, debugging,and
 object-oriented-programing instead of simply completing tutorial.
 
 ## Author
